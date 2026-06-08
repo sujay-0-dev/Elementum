@@ -7,21 +7,21 @@ const testimonials = [
     name: "Sarah Jenkins",
     role: "CMO, TechNova",
     content: "Elementum delivered our platform well within the aggressive timeline we set. The design is immaculate, and we saw a 50% increase in user engagement within the first month.",
-    avatar: "/@fs/home/sujay-barman/.gemini/antigravity/brain/23e73776-551c-44b2-a479-071b9d236d88/team_avatar_1_1780926603556.png"
+    avatar: "/team_avatar_1.png"
   },
   {
     id: 2,
     name: "David Chen",
     role: "Founder, Lumina",
     content: "Their ability to rapidly prototype and test ideas saved us months of development time. They don't just write code; they act as a true strategic partner.",
-    avatar: "/@fs/home/sujay-barman/.gemini/antigravity/brain/23e73776-551c-44b2-a479-071b9d236d88/team_avatar_2_1780926619026.png"
+    avatar: "/team_avatar_2.png"
   },
   {
     id: 3,
     name: "Marcus Thorne",
     role: "VP Product, Nexus Global",
     content: "The technical architecture they implemented is incredibly scalable. Our new dashboard handles 10x the traffic with zero latency issues. Exceptional work.",
-    avatar: "/@fs/home/sujay-barman/.gemini/antigravity/brain/23e73776-551c-44b2-a479-071b9d236d88/team_avatar_3_1780926633200.png"
+    avatar: "/team_avatar_3.png"
   }
 ];
 

@@ -88,7 +88,7 @@ export default function About() {
             {/* Main Image */}
             <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-2xl relative aspect-[4/3] bg-slate-100 dark:bg-slate-800">
               <img 
-                src="/@fs/home/sujay-barman/.gemini/antigravity/brain/23e73776-551c-44b2-a479-071b9d236d88/agency_team_photo_1780927648467.png" 
+                src="/agency_team_photo.png" 
                 alt="Our Studio Team" 
                 className="w-full h-full object-cover"
               />

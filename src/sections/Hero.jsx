@@ -83,7 +83,7 @@ export default function Hero() {
           {/* Mockup Image */}
           <div className="h-[400px] md:h-[600px] bg-slate-50 dark:bg-slate-900 relative overflow-hidden">
             <img 
-              src="/@fs/home/sujay-barman/.gemini/antigravity/brain/23e73776-551c-44b2-a479-071b9d236d88/saas_dashboard_preview_1780927633467.png" 
+              src="/saas_dashboard_preview.png" 
               alt="Platform Preview" 
               className="hero-image absolute top-0 left-0 w-full h-[120%] object-cover object-top opacity-90"
             />
